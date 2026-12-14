@@ -2,7 +2,7 @@
 
 261361 Software Engineering, semester 2/2569, Computer Engineering, Chiang Mai University.
 
-**Vision:** TBD (the team is writing its requirements)
+**Vision:** สำหรับร้านค้าในชุมชนที่อยากมีตัวตนออนไลน์แต่ทำเว็บไซต์เองไม่ได้ แพลตฟอร์มท่องเที่ยวชุมชนนี้คือแพลตฟอร์มที่รวมหลายชุมชน ที่ให้แต่ละชุมชนแสดงร้านค้าและสินค้า และรับลงทะเบียน Workshop ได้ในที่เดียว
 
 ## Links
 
@@ -10,7 +10,7 @@
 |---|---|
 | Product Backlog / task board | [GitHub Projects](https://github.com/users/sriv95/projects/7/views/1) |
 | Team documents | [Notion](https://app.notion.com/p/261316-SE-KC-Fastfood-43073d9b9f5280f5a377da9cd14fb20f) |
-| PRD (`docs/prd.md`) | TBD |
+| PRD | [docs/prd.md](docs/prd.md) |
 | Staging | TBD |
 
 ## Team
