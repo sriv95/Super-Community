@@ -43,4 +43,8 @@ TBD (tech stack not chosen yet)
 
 ## CI and deployment
 
-TBD (CI badge and staging link)
+[![CI](https://github.com/sriv95/KC-Fastfood---Super-Community/actions/workflows/ci.yml/badge.svg)](https://github.com/sriv95/KC-Fastfood---Super-Community/actions/workflows/ci.yml)
+
+CI scans for secrets on every pull request. Build, lint and tests are added once the tech stack is chosen.
+
+Staging: TBD
