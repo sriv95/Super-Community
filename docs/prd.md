@@ -12,7 +12,7 @@ Status: draft. Problem, vision, success criteria and scope are copied from the t
 
 ## Product Goal
 
-TBD: one sentence that says who benefits and what changes for them by the end of Release 2.
+By the end of Release 2, community tourism groups that can't build their own website publish their shops, products and workshops on one shared platform, and tourists find them and register for a workshop from their phone in 5 minutes or less.
 
 ## Success metrics
 
@@ -26,9 +26,9 @@ Success criteria from the proposal:
 
 | Metric | Baseline (today) | Target (by Release 2) | How and when measured |
 |---|---|---|---|
-| TBD | TBD | TBD | TBD |
-| TBD | TBD | TBD | TBD |
-| TBD | TBD | TBD | TBD |
+| Approved pilot communities live on the platform | 0 (the platform is not live yet) | ≥ 1 community approved and public | Count on the Super Admin dashboard, checked at the Release 1 review and again at the Release 2 review |
+| Shops whose owner has posted a product or workshop | 0 (the platform is not live yet) | ≥ 1 shop | Shop list in the system, checked at the Release 1 and Release 2 reviews |
+| Time for a tourist to register for a workshop on a phone | No online registration today (TBD: confirm the current way with the client) | ≤ 5 minutes | Timed test with the client on a phone, at the Release 2 review |
 
 ## Scope
 
